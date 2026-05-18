@@ -21,9 +21,9 @@ Cada botón en la interfaz se conecta con un directorio específico:
 
 | Paso | Botón | Qué hace | Directorio involucrado |
 |------|-------|----------|------------------------|
-| 1 | **Seleccionar Foto** | Abre un diálogo para elegir un archivo JPG/PNG/TIFF | `samples/` contiene imágenes de prueba |
-| 2 | **Recortar Ionograma** | Dibuja un rectángulo sobre la imagen. Confirmar con click central o doble-click | — |
-| 3 | **Corregir Ionograma** | Colocar 4 o 6 puntos de control sobre el recorte. Confirmar con click central o doble-click | — |
+| 1 | **Seleccionar Foto** | Abre un diálogo para elegir un archivo JPG/PNG/TIFF | - |
+| 2 | **Recortar Ionograma** | Dibuja un rectángulo sobre la imagen. Confirmar con click central o doble-click | - |
+| 3 | **Corregir Ionograma** | Colocar 4 o 6 puntos de control sobre el recorte. Confirmar con click central o doble-click | - |
 | 4 | Campo **Estación** | Ingresar código de estación (obligatorio) | Define la subcarpeta en `Analog/{estacion}/...` |
 | 5 | **Guardar Ionograma** | Escribe el PNG corregido en disco | `Analog/{estacion}/{año}/{mes}/{dia}/{archivo}.png` |
 
@@ -32,11 +32,6 @@ Cada botón en la interfaz se conecta con un directorio específico:
 ```
 SoCIo_v2/
 ├── SoCIo.m                 ← Script principal. Se ejecuta con >> SoCIo
-├── samples/                ← Imágenes de entrada para probar el software
-│   ├── img003.jpg          ─ Fotografías escaneadas de ionogramas reales
-│   ├── img003b.jpg
-│   ├── ...
-│   └── 19730104_020000.png
 ├── Analog/                 ← Directorio de salida (se crea automáticamente al guardar)
 │                             Organización: Analog/{estacion}/{año}/{mes}/{dia}/
 └── README.md
